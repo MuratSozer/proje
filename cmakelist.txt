@@ -1,0 +1,15 @@
+ Tetris projesi cmake dosyası
+cmake_minimum_required(VERSION 3.0)
+project(TetrisOyunu)
+
+ Derleyici standartı
+set(CMAKE_CXX_STANDARD 14)
+
+ SFML kutuphanesi
+find_package(SFML 2.5 COMPONENTS graphics window system REQUIRED)
+
+ Proje dosyası
+add_executable(Tetris main.cpp)
+
+ SFML linkleri
+target_link_libraries(Tetris sfml-graphics sfml-window sfml-system)
